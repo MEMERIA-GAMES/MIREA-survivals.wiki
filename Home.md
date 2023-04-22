@@ -7,7 +7,7 @@
 <img src="https://user-images.githubusercontent.com/86519457/233740720-41712084-384a-4b7d-bc79-be7c85c3db94.png" width="200" height="200">
 
 ---
-- Об управлении можно почитать здесь
+- Об управлении можно почитать [здесь](https://github.com/MEMERIA-GAMES/MIREA-survivals/wiki/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B8)
 
-- Враги описаны тут, а доступные персонажи тут
+- Враги описаны [тут](https://github.com/MEMERIA-GAMES/MIREA-survivals/wiki/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B8), а доступные персонажи [тут](https://github.com/MEMERIA-GAMES/MIREA-survivals/wiki/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B8)
 

@@ -16,3 +16,5 @@
 
 - Враги описаны [тут](https://github.com/MEMERIA-GAMES/MIREA-survivals/wiki/%D0%92%D1%80%D0%B0%D0%B3%D0%B8), а доступные персонажи [тут](https://github.com/MEMERIA-GAMES/MIREA-survivals/wiki/%D0%9F%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B8)
 
+- Лор мира **MeMeSurvivals** высечен [тут](https://github.com/MEMERIA-GAMES/MIREA-survivals/wiki/Лор)
+
